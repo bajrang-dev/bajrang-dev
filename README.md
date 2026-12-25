@@ -9,7 +9,7 @@
 
 <a href="https://bajrang-dev.github.io/#research"><img align="right" width="36%" src="https://bajrang-dev.github.io/assets/protein.webp" alt="A folded protein drawn in blue, gold and orange ribbons"></a>
 
-I’m a **biomedical engineer** from IIT (BHU), Varanasi. As an Amgen Scholar at NUS, I studied why breast cancer cells become resistant to doxorubicin.
+I’m a **biomedical engineer** from IIT (BHU), Varanasi. I am working on finding better representations to model biological systems.
 
 **Can you tell how a drug works from a picture of a cell?**
 
